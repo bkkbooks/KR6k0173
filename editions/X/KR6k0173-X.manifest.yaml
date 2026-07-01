@@ -1,0 +1,546 @@
+canonical_identifier: bkk:krp/KR6k0173/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0173/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 四分律名義標釋
+  identifiers:
+    krp: KR6k0173
+    cbeta: X44n0744
+    cbeta_old_id: X44n0744
+    authorityid: CA0002796
+    json_key: X0744
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X44/X44n0744.xml
+    old_id: X44n0744
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0173_000-X.yaml, hash: 'sha256:0fc21276302a11aff5df5eee7be6fe847ccc5ee742b1cdc67a13faf76f37c9e7'}
+  - {seq: 1, filename: KR6k0173_001-X.yaml, hash: 'sha256:edcd1e9778ea3f0161e56a808eee683bee328369d2fd1f93a7f372362bd72c74'}
+  - {seq: 2, filename: KR6k0173_002-X.yaml, hash: 'sha256:8cd5043aac93891ac625fcabaa977f2caac325ca47806e5f849578a1dc835b71'}
+  - {seq: 3, filename: KR6k0173_003-X.yaml, hash: 'sha256:ff85fbb34901231202e5bd431f337f35ecb25eca6193e12254e029486b26c7cd'}
+  - {seq: 4, filename: KR6k0173_004-X.yaml, hash: 'sha256:e22aa4ec3f87e5eac6fabd5d3de65b5db1126570a70ebefa1dc5730fba2fb730'}
+  - {seq: 5, filename: KR6k0173_005-X.yaml, hash: 'sha256:58edc23daf9c8736ede73c079512260965634ae0fb3ab46032a6527b9f7b4d8f'}
+  - {seq: 6, filename: KR6k0173_006-X.yaml, hash: 'sha256:df68bb490b2ac312d14de8f07e8b1ca08bcfa93b08532b8dc61cffd3930bbf08'}
+  - {seq: 7, filename: KR6k0173_007-X.yaml, hash: 'sha256:de47148561c51a332180d02027900f66d32d961732089093f643d9429167e7db'}
+  - {seq: 8, filename: KR6k0173_008-X.yaml, hash: 'sha256:05af5a3559e6fc3d1282776e1f67964d65e7090f0aedd8bb46ac13a0238d347c'}
+  - {seq: 9, filename: KR6k0173_009-X.yaml, hash: 'sha256:4182d7c75d1647691d8b15a690dfbd8244fadd0930c0166655e470a0693286b5'}
+  - {seq: 10, filename: KR6k0173_010-X.yaml, hash: 'sha256:d0dc5cf4913a75d228d7aa823f15d0b88a0401eb172db7435b7ec122a24c7287'}
+  - {seq: 11, filename: KR6k0173_011-X.yaml, hash: 'sha256:7d0fec4379962ac12f0fcc410d2eb378b68477032e7203e9af3e5b39ca69ab0a'}
+  - {seq: 12, filename: KR6k0173_012-X.yaml, hash: 'sha256:b06aa5bbe58e2c8c672f071c53f2e1ae66f01406eb2f5161df535f6a48237b07'}
+  - {seq: 13, filename: KR6k0173_013-X.yaml, hash: 'sha256:404b8077169768191b6ca0126eabfe5f09494f7a78258df0304889863ebabfe1'}
+  - {seq: 14, filename: KR6k0173_014-X.yaml, hash: 'sha256:6fb8265cfacf67d7d4f32f633c4608f65aca8ee437f3ce8597425d7262418f7e'}
+  - {seq: 15, filename: KR6k0173_015-X.yaml, hash: 'sha256:9a5b9fa54b82793addf4f7b65bf3168ca05ce907e75f6cc1867bdea625a8b322'}
+  - {seq: 16, filename: KR6k0173_016-X.yaml, hash: 'sha256:78df0400284b7995a16fd09c31bb467cbe141242f77053d4ae519beea7b10f62'}
+  - {seq: 17, filename: KR6k0173_017-X.yaml, hash: 'sha256:d9db4b507c14ef9ee8cfef963eb67f2a143d7b8c20d8ee50964db4c14616a257'}
+  - {seq: 18, filename: KR6k0173_018-X.yaml, hash: 'sha256:3a29edbaa0a7f69d8e9347938165f27123c6bef8b4d72703a8c07ea17d367d66'}
+  - {seq: 19, filename: KR6k0173_019-X.yaml, hash: 'sha256:d9076b3476e5b004669507fec1d843e09a03cdabeda7750a35691e4082ea82eb'}
+  - {seq: 20, filename: KR6k0173_020-X.yaml, hash: 'sha256:c0db225edba59f7cc3d53f47b9633d32f6252df02273837f5f1adc58d5001cde'}
+  - {seq: 21, filename: KR6k0173_021-X.yaml, hash: 'sha256:61bbb3839b24cf3d173a8a7a79d8e7fa66f3aab30f5f3099980bd0d2d3b2972b'}
+  - {seq: 22, filename: KR6k0173_022-X.yaml, hash: 'sha256:b0117706a331b668d53bf341cce2daa3e6e94b359e657727d5bfa7f3ec571ee4'}
+  - {seq: 23, filename: KR6k0173_023-X.yaml, hash: 'sha256:70caaf6a2a47c42060f63baf03dace9779f42774c847ac44d60ca18efb7f183d'}
+  - {seq: 24, filename: KR6k0173_024-X.yaml, hash: 'sha256:e1251119b5b090ed51de84f473aa875c1c6614dee3a9be025074f5241c861696'}
+  - {seq: 25, filename: KR6k0173_025-X.yaml, hash: 'sha256:20732527c73a755fe484accc0e4f7d5c9383eeaaa20f48ed46b7b71e14eee3a4'}
+  - {seq: 26, filename: KR6k0173_026-X.yaml, hash: 'sha256:da1cf570ed53b63a524cff44e7803cf6bf2650312e04a63df70e91beef404320'}
+  - {seq: 27, filename: KR6k0173_027-X.yaml, hash: 'sha256:7c9ff00516293d698387d4121925f81a6aed077854fb4a1307da6b2aeff3a5b0'}
+  - {seq: 28, filename: KR6k0173_028-X.yaml, hash: 'sha256:27c1572dd209b30543a86e96ccb4a5499a00b0cbb3b75e73c170442ba5f20420'}
+  - {seq: 29, filename: KR6k0173_029-X.yaml, hash: 'sha256:b6ef7c7ceff02040bf787629ce56d306e3102d45cf6c7ed4c1bd9baaab21915f'}
+  - {seq: 30, filename: KR6k0173_030-X.yaml, hash: 'sha256:a673963d763bdf6b3628a43204fb6fcc93b621343d40c2bd12a6234a96383c73'}
+  - {seq: 31, filename: KR6k0173_031-X.yaml, hash: 'sha256:97393049aace83fea9c0669027fe4892d7814e33e28d579c90c54f94e89111bd'}
+  - {seq: 32, filename: KR6k0173_032-X.yaml, hash: 'sha256:dbf027d85664b0563806dfe4d71aa85f876375092382c20285e0d8e441970ee7'}
+  - {seq: 33, filename: KR6k0173_033-X.yaml, hash: 'sha256:29b1f9aab41cf2c33a2aed6dfe62362912a1f7863383a2b1958a0893819b9ea2'}
+  - {seq: 34, filename: KR6k0173_034-X.yaml, hash: 'sha256:a724d96d11ff7dce61ce962a1a9e9ea1cf85eaa9093971c4dce6d2a67e7d3464'}
+  - {seq: 35, filename: KR6k0173_035-X.yaml, hash: 'sha256:da8bb2dc4de073b69a16e6296b04efabc381b2711d7f9f9fc938dcc380e9d7ce'}
+  - {seq: 36, filename: KR6k0173_036-X.yaml, hash: 'sha256:384c0d12efd5e4a46e9eacfa50111988fda2c2a41ac87ff5631ede54ee007fa3'}
+  - {seq: 37, filename: KR6k0173_037-X.yaml, hash: 'sha256:2235f10b1872806ee947bfbfd0bb6e8f6ac4d4e72e2e01fabca827e55a28d89a'}
+  - {seq: 38, filename: KR6k0173_038-X.yaml, hash: 'sha256:59a7ce47e1643e5287f065bb5e20facf95086141d2062932a02bb28d935ad73f'}
+  - {seq: 39, filename: KR6k0173_039-X.yaml, hash: 'sha256:d2fb5c1ee41aa6a736b446bb3f77fe3a8ed10f77020f8e520cf9e10b84e5ef82'}
+  - {seq: 40, filename: KR6k0173_040-X.yaml, hash: 'sha256:74d75ad1bacab31953d6182cb3336f471125890c7aafadd06191049d6fa1b17a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0173_000-X.markers.yaml, hash: 'sha256:a360c868e3980fc137e749482ed9e9ae2692fe72ab78488168016ec96533afc1'}
+  - {seq: 1, role: markers, filename: assets/KR6k0173_001-X.markers.yaml, hash: 'sha256:7fd4561c3148ff93ea71b6651b20f1c730b17858f73d9e55c197c0ca018253b8'}
+  - {seq: 2, role: markers, filename: assets/KR6k0173_002-X.markers.yaml, hash: 'sha256:c6f53fabeb79d669ef2cfe4bf25171e0970734155973374982904e88eb147f5f'}
+  - {seq: 3, role: markers, filename: assets/KR6k0173_003-X.markers.yaml, hash: 'sha256:e3ff3b8ab0f87e4c63431b9e8e11353cbf12138320f282496ab8ca5db303fbd8'}
+  - {seq: 4, role: markers, filename: assets/KR6k0173_004-X.markers.yaml, hash: 'sha256:9c19e2906c65db94a9acabb400ad44c037677666f69e484377312f75d39c674f'}
+  - {seq: 5, role: markers, filename: assets/KR6k0173_005-X.markers.yaml, hash: 'sha256:2cb38ce19723a760e643fda920a5542d5104ce8b70d0a16bfc09e21a373a9c83'}
+  - {seq: 6, role: markers, filename: assets/KR6k0173_006-X.markers.yaml, hash: 'sha256:d59c9ab00ea6e5eeb70f02e7be2167b859bc9f60b7c639a9bacb3bda31ef274e'}
+  - {seq: 7, role: markers, filename: assets/KR6k0173_007-X.markers.yaml, hash: 'sha256:3ed806c2c5d1f95681507a28f65ccdd2dc65c05e3be795b3d44bb7ad0adf9d72'}
+  - {seq: 8, role: markers, filename: assets/KR6k0173_008-X.markers.yaml, hash: 'sha256:ef22cb169b9a36a9e0c78686e5d9dea3a751f4ac90bac3e8507dabf4f34b4bd8'}
+  - {seq: 9, role: markers, filename: assets/KR6k0173_009-X.markers.yaml, hash: 'sha256:64ede453af4f17dde3b5501f58c23a385131b4ae371bc4d4085778ee9bb32307'}
+  - {seq: 10, role: markers, filename: assets/KR6k0173_010-X.markers.yaml, hash: 'sha256:0eba77588d9885ce67c53d6d9211e81eda1fc741a9d62c58acf0a1ef704128c7'}
+  - {seq: 11, role: markers, filename: assets/KR6k0173_011-X.markers.yaml, hash: 'sha256:b12b35a4916eab403d40a1766da1e80cfd05c8f890eb5673e2eb25dab27c2e44'}
+  - {seq: 12, role: markers, filename: assets/KR6k0173_012-X.markers.yaml, hash: 'sha256:50f9c1ea4662649ff6becd2cf6dd6199e2e61130cb167e24f431df4396b37e6f'}
+  - {seq: 13, role: markers, filename: assets/KR6k0173_013-X.markers.yaml, hash: 'sha256:3b7ecc018653615c40c7cefc6dfc17f24dfafc19701a8bac2f5adc7b67ced7ec'}
+  - {seq: 14, role: markers, filename: assets/KR6k0173_014-X.markers.yaml, hash: 'sha256:9fe1f3d7b3c023b84f677acc2f6a34086562dad8353159b555e794ac08c883c8'}
+  - {seq: 15, role: markers, filename: assets/KR6k0173_015-X.markers.yaml, hash: 'sha256:3d0bd58a07fef6686d17e87888fdbf99c59967ce8f9f9c0b754b4f57dd79d926'}
+  - {seq: 16, role: markers, filename: assets/KR6k0173_016-X.markers.yaml, hash: 'sha256:c6bcd0a6d90aed7fa1cfa3f8867abff9478b725237ea39c78bd74141716e6e53'}
+  - {seq: 17, role: markers, filename: assets/KR6k0173_017-X.markers.yaml, hash: 'sha256:d2ab609e49c549d8880f310e7a8e459746b7f06187c4c065dbe7f7e1d1e4f9b3'}
+  - {seq: 18, role: markers, filename: assets/KR6k0173_018-X.markers.yaml, hash: 'sha256:fb5c475ebde172106daef086c15db8d5321c4ad7be29a61605b2f4d7536fcb9c'}
+  - {seq: 19, role: markers, filename: assets/KR6k0173_019-X.markers.yaml, hash: 'sha256:2f9a231dfa734e98bc3743e15bd3a4a222e63609d3e9beea18ad054649eb18c7'}
+  - {seq: 20, role: markers, filename: assets/KR6k0173_020-X.markers.yaml, hash: 'sha256:d443fe60a314395e7935fea2e1794ca03c1ef60fa9a3a9a9a609a075940c78e6'}
+  - {seq: 21, role: markers, filename: assets/KR6k0173_021-X.markers.yaml, hash: 'sha256:973dc8025d73542adfe973f075208232139dea478d056be5202f130f8e7007a0'}
+  - {seq: 22, role: markers, filename: assets/KR6k0173_022-X.markers.yaml, hash: 'sha256:88d7b26be26b195b4085b4485375c1ac3191488759a116c7a47f46173205db62'}
+  - {seq: 23, role: markers, filename: assets/KR6k0173_023-X.markers.yaml, hash: 'sha256:a47d9f5396a8bbccaff0ed2cd0313b0b183fa50afeefc43a9dbac793921516ab'}
+  - {seq: 24, role: markers, filename: assets/KR6k0173_024-X.markers.yaml, hash: 'sha256:8ab7d8212f4b34630b05779bf169ea5f9217f8b16730d7fc233c0ff05af2d46f'}
+  - {seq: 25, role: markers, filename: assets/KR6k0173_025-X.markers.yaml, hash: 'sha256:c060fdc1175984d3aad974f8f550779c56afbd31284b7dbe8859fca90c840f6f'}
+  - {seq: 26, role: markers, filename: assets/KR6k0173_026-X.markers.yaml, hash: 'sha256:8d6a8b737cbd2a252ebb202a2ffdf028ecdfb0fd385414378b5409582ce5e721'}
+  - {seq: 27, role: markers, filename: assets/KR6k0173_027-X.markers.yaml, hash: 'sha256:e83e39fd4fd4366eddf5835dd748c2836586b7cc3bb47941ba39d88fc29a5945'}
+  - {seq: 28, role: markers, filename: assets/KR6k0173_028-X.markers.yaml, hash: 'sha256:18c433cd0de0e34f9ef596c2ffe49db979c71d5e6e58c7c2801523741db63852'}
+  - {seq: 29, role: markers, filename: assets/KR6k0173_029-X.markers.yaml, hash: 'sha256:d43fcc5a31c95d63a12077df4ddb13453242126abf7f3b6e0e2de4529eee6f68'}
+  - {seq: 30, role: markers, filename: assets/KR6k0173_030-X.markers.yaml, hash: 'sha256:8a2029251b2148f2a7d767e344766335f02b22584c23f7e54c8f0e3de25a5407'}
+  - {seq: 31, role: markers, filename: assets/KR6k0173_031-X.markers.yaml, hash: 'sha256:9ce6096239cc2ff81f823517c1c0c7a7ab586bfa8d41cfc4840d1f77d6cca566'}
+  - {seq: 32, role: markers, filename: assets/KR6k0173_032-X.markers.yaml, hash: 'sha256:54c6299e34b370ca18ed44129d4bcbcd8c62fc5d125548f50a3ce42aaf3f8d7c'}
+  - {seq: 33, role: markers, filename: assets/KR6k0173_033-X.markers.yaml, hash: 'sha256:01d85f0597ad9fdc6c8d66e2ebaa413d91d70d6cadca72b593fa2892ad8dede8'}
+  - {seq: 34, role: markers, filename: assets/KR6k0173_034-X.markers.yaml, hash: 'sha256:2203016b79ef4a0a004def2436f7222a395d64d88f15c8935b3affb0dbcb9d33'}
+  - {seq: 35, role: markers, filename: assets/KR6k0173_035-X.markers.yaml, hash: 'sha256:74ddf3a045f5ef07fef6ed655ac9c5a8f2acbeef9977f31681be07e73709e263'}
+  - {seq: 36, role: markers, filename: assets/KR6k0173_036-X.markers.yaml, hash: 'sha256:739b88c951b38002c35ac10dd3b3aa3a729486b04eb6aa511809cfe0489507d7'}
+  - {seq: 37, role: markers, filename: assets/KR6k0173_037-X.markers.yaml, hash: 'sha256:1833c347731b3a466416d2b5a7817a3521369aef900d72ebfb2ae2769f8122cc'}
+  - {seq: 38, role: markers, filename: assets/KR6k0173_038-X.markers.yaml, hash: 'sha256:fb376deb16bf5e590f1fce7c73a2930d4d7881244f602b3b54e7b755fb1e7835'}
+  - {seq: 39, role: markers, filename: assets/KR6k0173_039-X.markers.yaml, hash: 'sha256:1e00e3e82a11a7c6d81e26df894266619427a84ef1c498412738a61c76c97b90'}
+  - {seq: 40, role: markers, filename: assets/KR6k0173_040-X.markers.yaml, hash: 'sha256:a4b4ff4c74dee7f045a925b4066093b2da73801cd2294dc12500eae551c1c578'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0173_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 744-A 四分律名義標釋序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0173_X_000-mulu-2
+    span:
+    - front
+    - 568
+    - 568
+  label: 總目
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0173_X_000-mulu-3
+    span:
+    - front
+    - 1222
+    - 1222
+  label: 四分律名義標釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0173_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 10143
+  label: 四分律名義標釋卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0173_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 9175
+  label: 四分律名義標釋卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0173_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 9424
+  label: 四分律名義標釋卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0173_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 9297
+  label: 四分律名義標釋卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0173_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 9771
+  label: 四分律名義標釋卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0173_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 8617
+  label: 四分律名義標釋卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0173_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 9561
+  label: 四分律名義標釋卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0173_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 6727
+  label: 四分律名義標釋卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0173_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 7960
+  label: 四分律名義標釋卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6k0173_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 8821
+  label: 四分律名義標釋卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6k0173_X_011-juan-start
+    span:
+    - body
+    - 0
+    - 8799
+  label: 四分律名義標釋卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6k0173_X_012-juan-start
+    span:
+    - body
+    - 0
+    - 9502
+  label: 四分律名義標釋卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6k0173_X_013-juan-start
+    span:
+    - body
+    - 0
+    - 9453
+  label: 四分律名義標釋卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6k0173_X_014-juan-start
+    span:
+    - body
+    - 0
+    - 7300
+  label: 四分律名義標釋卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6k0173_X_015-juan-start
+    span:
+    - body
+    - 0
+    - 8400
+  label: 四分律名義標釋卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6k0173_X_016-juan-start
+    span:
+    - body
+    - 0
+    - 8493
+  label: 四分律名義標釋卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6k0173_X_017-juan-start
+    span:
+    - body
+    - 0
+    - 9543
+  label: 四分律名義標釋卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6k0173_X_018-juan-start
+    span:
+    - body
+    - 0
+    - 9369
+  label: 四分律名義標釋卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6k0173_X_019-juan-start
+    span:
+    - body
+    - 0
+    - 7696
+  label: 四分律名義標釋卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6k0173_X_020-juan-start
+    span:
+    - body
+    - 0
+    - 8912
+  label: 四分律名義標釋卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6k0173_X_021-juan-start
+    span:
+    - body
+    - 0
+    - 8960
+  label: 四分律名義標釋卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6k0173_X_022-juan-start
+    span:
+    - body
+    - 0
+    - 9073
+  label: 四分律名義標釋卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6k0173_X_023-juan-start
+    span:
+    - body
+    - 0
+    - 8504
+  label: 四分律名義標釋卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6k0173_X_024-juan-start
+    span:
+    - body
+    - 0
+    - 10485
+  label: 四分律名義標釋卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6k0173_X_025-juan-start
+    span:
+    - body
+    - 0
+    - 10033
+  label: 四分律名義標釋卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6k0173_X_026-juan-start
+    span:
+    - body
+    - 0
+    - 7914
+  label: 四分律名義標釋卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6k0173_X_027-juan-start
+    span:
+    - body
+    - 0
+    - 7023
+  label: 四分律名義標釋卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6k0173_X_028-juan-start
+    span:
+    - body
+    - 0
+    - 8564
+  label: 四分律名義標釋卷第二十八
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6k0173_X_029-juan-start
+    span:
+    - body
+    - 0
+    - 8486
+  label: 四分律名義標釋卷第二十九
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6k0173_X_030-juan-start
+    span:
+    - body
+    - 0
+    - 9602
+  label: 四分律名義標釋卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6k0173_X_031-juan-start
+    span:
+    - body
+    - 0
+    - 8647
+  label: 四分律名義標釋卷第三十一
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6k0173_X_032-juan-start
+    span:
+    - body
+    - 0
+    - 7647
+  label: 四分律名義標釋卷第三十二
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6k0173_X_033-juan-start
+    span:
+    - body
+    - 0
+    - 7695
+  label: 四分律名義標釋卷第三十三
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6k0173_X_034-juan-start
+    span:
+    - body
+    - 0
+    - 9484
+  label: 四分律名義標釋卷第三十四
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6k0173_X_035-juan-start
+    span:
+    - body
+    - 0
+    - 9508
+  label: 四分律名義標釋卷第三十五
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6k0173_X_036-juan-start
+    span:
+    - body
+    - 0
+    - 7278
+  label: 四分律名義標釋卷第三十六
+  type: juan
+  level: 1
+- ref:
+    seq: 37
+    marker_id: KR6k0173_X_037-juan-start
+    span:
+    - body
+    - 0
+    - 7981
+  label: 四分律名義標釋卷第三十七
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6k0173_X_038-juan-start
+    span:
+    - body
+    - 0
+    - 8465
+  label: 四分律名義標釋卷第三十八
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6k0173_X_039-juan-start
+    span:
+    - body
+    - 0
+    - 6806
+  label: 四分律名義標釋卷第三十九
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6k0173_X_040-juan-start
+    span:
+    - body
+    - 0
+    - 8252
+  label: 四分律名義標釋卷第四十
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6k0173_X_040-mulu-1
+    span:
+    - body
+    - 7450
+    - 7450
+  label: No. 744-B 四分律名義標釋䟦語
+  type: mulu
+  level: 1
+hash: sha256:76374e725c379eb1536761aeadf478774e2dc4e3f54416acb2f7008b77d5ae08
