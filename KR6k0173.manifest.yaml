@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6k0173_000.yaml, hash: 'sha256:0a6a19f422e232bbd5f468af25d2d186428a94071d30be12679e9ab0bc8b4ef9'}
+  - {seq: 0, filename: KR6k0173_000.yaml, hash: 'sha256:3869f4dc2aa2bf4a024fd675b52b8319d35bbcf8426d51775a26c4e3b53b4eda'}
   - {seq: 1, filename: KR6k0173_001.yaml, hash: 'sha256:5a836c6a75ad9041261c7747a2e26623d69a8aea5a1459af7bc7d04f2625a52c'}
   - {seq: 2, filename: KR6k0173_002.yaml, hash: 'sha256:ad91729be63435d04ab33e0145206d97e96a086c25a034cb9b116180d1465de3'}
   - {seq: 3, filename: KR6k0173_003.yaml, hash: 'sha256:166e657175437250de21fa5c5b9ffbf991e0776493bfec099de58ea3d43d93cb'}
@@ -63,7 +63,7 @@ assets:
   - {seq: 39, filename: KR6k0173_039.yaml, hash: 'sha256:45789f8fa6ec565350598a09134880e82c8a14b20cded9fe6617678867d9ef35'}
   - {seq: 40, filename: KR6k0173_040.yaml, hash: 'sha256:7aa99bd22adb348b0d449531ae99fd3d42b7595d7ae0076a68fb67fbc6813d6a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0173_000.markers.yaml, hash: 'sha256:f54f452962f3b6b56b9ef90434420385d6bb8ba15889c24d8b4331134acb431e'}
+  - {seq: 0, role: markers, filename: assets/KR6k0173_000.markers.yaml, hash: 'sha256:d21c079f73f142e0b89bd2f11b0d3330cbbf453c47fcf1d84309deac924295aa'}
   - {seq: 1, role: markers, filename: assets/KR6k0173_001.markers.yaml, hash: 'sha256:0c2b7361f749979d61d282064793c64bab04f67aa079abe5ac6981777c9cf633'}
   - {seq: 2, role: markers, filename: assets/KR6k0173_002.markers.yaml, hash: 'sha256:02b18c5e84619080b2fd887708d656f782c1913207c6fc774f61c2cd36ddd06c'}
   - {seq: 3, role: markers, filename: assets/KR6k0173_003.markers.yaml, hash: 'sha256:e595930cb72f857eaa70e329af4fa3d8df8997915af7f31bac96c40497ee5b8e'}
@@ -109,7 +109,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0173_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 744-A 四分律名義標釋序
@@ -119,7 +119,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0173_X_000-mulu-2
     span:
-    - front
+    - body
     - 568
     - 568
   label: 總目
@@ -129,7 +129,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6k0173_X_000-mulu-3
     span:
-    - front
+    - body
     - 1222
     - 1222
   label: 四分律名義標釋
@@ -545,7 +545,7 @@ table_of_contents:
   label: No. 744-B 四分律名義標釋䟦語
   type: mulu
   level: 1
-hash: sha256:75b41fe2bbab285f225c921c50d7cca14032455ffefbb68d7df6779d5c7fa7b1
+hash: sha256:541c2cc2d51c806e69034e180e50b1562d4053888d559ce5d664b07bcf426f73
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
